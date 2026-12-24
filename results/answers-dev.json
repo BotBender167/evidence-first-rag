@@ -1,0 +1,26 @@
+{
+ "plain RAG": {
+  "answered_when_answerable": 0.9090909090909091,
+  "refused_when_unanswerable": 0.8,
+  "answered_with_gold_page": 0.5454545454545454,
+  "faithfulness": 0.5714285714285714,
+  "citation_support": 0.5714285714285714,
+  "sentences": 14
+ },
+ "no cut-off": {
+  "answered_when_answerable": 0.9090909090909091,
+  "refused_when_unanswerable": 0.6,
+  "answered_with_gold_page": 0.8181818181818182,
+  "faithfulness": 0.6428571428571429,
+  "citation_support": 0.6428571428571429,
+  "sentences": 14
+ },
+ "evidence-first": {
+  "answered_when_answerable": 0.6363636363636364,
+  "refused_when_unanswerable": 1,
+  "answered_with_gold_page": 0.6363636363636364,
+  "faithfulness": 0.75,
+  "citation_support": 0.75,
+  "sentences": 8
+ }
+}

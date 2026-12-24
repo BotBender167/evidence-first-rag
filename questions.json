@@ -1,0 +1,449 @@
+[
+ {
+  "id": "q01",
+  "split": "dev",
+  "type": "code",
+  "question": "What does MAP 2.3 require?",
+  "evidence": [
+   "Scientific integrity and TEVV considerations are identified and documented"
+  ]
+ },
+ {
+  "id": "q02",
+  "split": "test",
+  "type": "code",
+  "question": "What does MEASURE 2.12 cover?",
+  "evidence": [
+   "Environmental impact and sustainability of AI model training and management activities"
+  ]
+ },
+ {
+  "id": "q03",
+  "split": "test",
+  "type": "code",
+  "question": "What does GOVERN 1.6 say should be in place?",
+  "evidence": [
+   "Mechanisms are in place to inventory AI systems"
+  ]
+ },
+ {
+  "id": "q04",
+  "split": "test",
+  "type": "code",
+  "question": "What is suggested action GV-1.3-007?",
+  "evidence": [
+   "Devise a plan to halt development or deployment of a GAI system that poses unacceptable negative risk"
+  ]
+ },
+ {
+  "id": "q05",
+  "split": "dev",
+  "type": "code",
+  "question": "What does action MS-2.5-003 ask teams to do?",
+  "evidence": [
+   "Review and verify sources and citations in GAI system outputs"
+  ]
+ },
+ {
+  "id": "q06",
+  "split": "test",
+  "type": "code",
+  "question": "According to MANAGE 1.3, what are the possible risk response options?",
+  "evidence": [
+   "Risk response options can include mitigating, transferring, avoiding, or accepting"
+  ]
+ },
+ {
+  "id": "q07",
+  "split": "test",
+  "type": "code",
+  "question": "What does MANAGE 2.4 require?",
+  "evidence": [
+   "supersede, disengage, or deactivate AI systems"
+  ]
+ },
+ {
+  "id": "q08",
+  "split": "dev",
+  "type": "code",
+  "question": "What should be reported under MG-4.3-003?",
+  "evidence": [
+   "Report GAI incidents in compliance with legal and regulatory requirements"
+  ]
+ },
+ {
+  "id": "q09",
+  "split": "test",
+  "type": "code",
+  "question": "What does GOVERN 6.2 cover?",
+  "evidence": [
+   "Contingency processes are in place to handle failures or incidents in third-party data"
+  ]
+ },
+ {
+  "id": "q10",
+  "split": "test",
+  "type": "code",
+  "question": "What exercises does MP-5.1-005 suggest?",
+  "evidence": [
+   "Conduct adversarial role-playing exercises, GAI red-teaming, or chaos testing"
+  ]
+ },
+ {
+  "id": "q11",
+  "split": "test",
+  "type": "code",
+  "question": "What does MEASURE 3.3 establish for end users?",
+  "evidence": [
+   "Feedback processes for end users and impacted communities to report problems and appeal system outcomes"
+  ]
+ },
+ {
+  "id": "q12",
+  "split": "dev",
+  "type": "code",
+  "question": "Which fields does GV-4.3-002 list for incident reports?",
+  "evidence": [
+   "minimum set of criteria necessary for GAI system incident reporting"
+  ]
+ },
+ {
+  "id": "q13",
+  "split": "test",
+  "type": "code",
+  "question": "What does MS-2.12-004 ask organizations to verify?",
+  "evidence": [
+   "carbon capture or offset programs"
+  ]
+ },
+ {
+  "id": "q14",
+  "split": "dev",
+  "type": "direct",
+  "question": "How does the AI RMF define risk?",
+  "evidence": [
+   "composite measure of an event's probability"
+  ]
+ },
+ {
+  "id": "q15",
+  "split": "test",
+  "type": "direct",
+  "question": "What are the four functions of the AI RMF Core?",
+  "evidence": [
+   "four functions: GOVERN, MAP, MEASURE, and MANAGE"
+  ]
+ },
+ {
+  "id": "q16",
+  "split": "test",
+  "type": "direct",
+  "question": "What are the three major categories of AI bias?",
+  "evidence": [
+   "systemic, computational and statistical, and human-cognitive"
+  ]
+ },
+ {
+  "id": "q17",
+  "split": "test",
+  "type": "direct",
+  "question": "What is residual risk?",
+  "evidence": [
+   "risk remaining after risk treatment",
+   "sum of all unmitigated risks"
+  ]
+ },
+ {
+  "id": "q18",
+  "split": "test",
+  "type": "direct",
+  "question": "What is the difference between direct and indirect prompt injection?",
+  "evidence": [
+   "Indirect prompt injection attacks occur when adversaries remotely"
+  ]
+ },
+ {
+  "id": "q19",
+  "split": "dev",
+  "type": "direct",
+  "question": "What are AI RMF temporal profiles?",
+  "evidence": [
+   "descriptions of either the current state or the desired, target state"
+  ]
+ },
+ {
+  "id": "q20",
+  "split": "test",
+  "type": "direct",
+  "question": "What is an algorithmic monoculture?",
+  "evidence": [
+   "refers to the phenomenon in which repeated use of the same model"
+  ]
+ },
+ {
+  "id": "q21",
+  "split": "test",
+  "type": "direct",
+  "question": "When was the AI RMF released?",
+  "evidence": [
+   "The AI RMF was released in January 2023"
+  ]
+ },
+ {
+  "id": "q22",
+  "split": "dev",
+  "type": "direct",
+  "question": "How do security and resilience differ?",
+  "evidence": [
+   "Security and resilience are related but distinct characteristics"
+  ]
+ },
+ {
+  "id": "q23",
+  "split": "test",
+  "type": "direct",
+  "question": "What were the four primary considerations of the Generative AI Public Working Group?",
+  "evidence": [
+   "Governance, Content Provenance, Pre-deployment Testing, and Incident Disclosure",
+   "Governance, Pre-Deployment Testing, Content Provenance, and Incident Disclosure"
+  ]
+ },
+ {
+  "id": "q24",
+  "split": "dev",
+  "type": "paraphrase",
+  "question": "What is the proper name for an AI making things up while sounding sure of itself?",
+  "evidence": [
+   "production of confidently stated but erroneous or false content",
+   "refers to a phenomenon in which GAI systems generate and confidently present"
+  ]
+ },
+ {
+  "id": "q25",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "How bad is the carbon footprint of training one large language model, compared with air travel?",
+  "evidence": [
+   "round-trip flights between San Francisco and New York"
+  ]
+ },
+ {
+  "id": "q26",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "When should an organization stop building or using an AI system?",
+  "evidence": [
+   "development and deployment should cease in a safe manner until risks can be sufficiently managed"
+  ]
+ },
+ {
+  "id": "q27",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "Does the framework tell a company how much risk is acceptable?",
+  "evidence": [
+   "it does not prescribe risk tolerance"
+  ]
+ },
+ {
+  "id": "q28",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "What goes wrong if a model learns mostly from AI-generated data?",
+  "evidence": [
+   "Model collapse can occur when model training over-relies on synthetic data"
+  ]
+ },
+ {
+  "id": "q29",
+  "split": "dev",
+  "type": "paraphrase",
+  "question": "Why might people put too much trust in what a chatbot tells them?",
+  "evidence": [
+   "excessive deference to automated systems",
+   "leading users to act upon or promote the false information",
+   "may further mislead humans into inappropriately trusting"
+  ]
+ },
+ {
+  "id": "q30",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "Can protecting privacy make a model less accurate?",
+  "evidence": [
+   "privacy-enhancing techniques can result in a loss in accuracy"
+  ]
+ },
+ {
+  "id": "q31",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "Once governance is set up, which step do most teams do next?",
+  "evidence": [
+   "most users of the AI RMF would start with the MAP function"
+  ]
+ },
+ {
+  "id": "q32",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "Should the people who build a model also be the ones who check it?",
+  "evidence": [
+   "separated from those verifying and validating the models",
+   "Ideally, AI actors carrying out verification",
+   "Internal experts who did not serve as front-line developers"
+  ]
+ },
+ {
+  "id": "q33",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "Has a fake picture ever moved the stock market?",
+  "evidence": [
+   "Pentagon blast went viral"
+  ]
+ },
+ {
+  "id": "q34",
+  "split": "dev",
+  "type": "paraphrase",
+  "question": "How could made-up output hurt patients?",
+  "evidence": [
+   "cause doctors to make incorrect diagnoses"
+  ]
+ },
+ {
+  "id": "q35",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "If a chatbot passes a professional licensing exam, does that prove it is reliable?",
+  "evidence": [
+   "does not guarantee GAI system validity or reliability in those domains"
+  ]
+ },
+ {
+  "id": "q36",
+  "split": "dev",
+  "type": "paraphrase",
+  "question": "What details can be attached to a file to show where it came from?",
+  "evidence": [
+   "Provenance metadata can include information about GAI model developers"
+  ]
+ },
+ {
+  "id": "q37",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "Which trustworthiness property is the foundation that all the others rest on?",
+  "evidence": [
+   "is a necessary condition of trustworthiness"
+  ]
+ },
+ {
+  "id": "q38",
+  "split": "test",
+  "type": "paraphrase",
+  "question": "Which concept explains why a system made a decision, rather than how?",
+  "evidence": [
+   "Interpretability can answer the question of"
+  ]
+ },
+ {
+  "id": "u01",
+  "split": "dev",
+  "type": "unanswerable",
+  "question": "What is the maximum fine under the EU AI Act for prohibited practices?",
+  "evidence": []
+ },
+ {
+  "id": "u02",
+  "split": "dev",
+  "type": "unanswerable",
+  "question": "What does GOVERN 7.2 require?",
+  "evidence": []
+ },
+ {
+  "id": "u03",
+  "split": "dev",
+  "type": "unanswerable",
+  "question": "Which vector database does NIST recommend for retrieval-augmented generation?",
+  "evidence": []
+ },
+ {
+  "id": "u04",
+  "split": "dev",
+  "type": "unanswerable",
+  "question": "How many parameters does GPT-4 have?",
+  "evidence": []
+ },
+ {
+  "id": "u05",
+  "split": "dev",
+  "type": "unanswerable",
+  "question": "What percentage of chatbot answers contain confabulations?",
+  "evidence": []
+ },
+ {
+  "id": "u06",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "What does MEASURE 5.1 require?",
+  "evidence": []
+ },
+ {
+  "id": "u07",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "What is suggested action GV-1.3-012?",
+  "evidence": []
+ },
+ {
+  "id": "u08",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "What minimum faithfulness score must a system reach before deployment?",
+  "evidence": []
+ },
+ {
+  "id": "u09",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "How much does it cost to get certified against the AI RMF?",
+  "evidence": []
+ },
+ {
+  "id": "u10",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "How many litres of water does it take to train a large language model?",
+  "evidence": []
+ },
+ {
+  "id": "u11",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "Which watermarking algorithm does NIST require organizations to use?",
+  "evidence": []
+ },
+ {
+  "id": "u12",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "By what date must federal agencies adopt the Generative AI Profile?",
+  "evidence": []
+ },
+ {
+  "id": "u13",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "What bias scores did NIST measure for Claude and Gemini?",
+  "evidence": []
+ },
+ {
+  "id": "u14",
+  "split": "test",
+  "type": "unanswerable",
+  "question": "How many people should be on an AI red team?",
+  "evidence": []
+ }
+]

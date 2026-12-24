@@ -1,0 +1,54 @@
+{
+ "bm25": {
+  "hit@1": 0.5454545454545454,
+  "hit@4": 0.7272727272727273,
+  "mrr": 0.6060606060606061,
+  "threshold": 13.782347793700042,
+  "answered_when_answerable": 0.36363636363636365,
+  "refused_when_unanswerable": 1,
+  "missed": [
+   "q14",
+   "q29",
+   "q36"
+  ]
+ },
+ "dense": {
+  "hit@1": 0.6363636363636364,
+  "hit@4": 0.6363636363636364,
+  "mrr": 0.6363636363636364,
+  "threshold": 0.7227241694927216,
+  "answered_when_answerable": 0.45454545454545453,
+  "refused_when_unanswerable": 1,
+  "missed": [
+   "q05",
+   "q12",
+   "q24",
+   "q29"
+  ]
+ },
+ "hybrid": {
+  "hit@1": 0.5454545454545454,
+  "hit@4": 0.7272727272727273,
+  "mrr": 0.6212121212121212,
+  "threshold": 0.032010245377015606,
+  "answered_when_answerable": 0.5454545454545454,
+  "refused_when_unanswerable": 1,
+  "missed": [
+   "q05",
+   "q14",
+   "q29"
+  ]
+ },
+ "rerank": {
+  "hit@1": 0.5454545454545454,
+  "hit@4": 0.8181818181818182,
+  "mrr": 0.6818181818181818,
+  "threshold": 0.658204197883606,
+  "answered_when_answerable": 0.6363636363636364,
+  "refused_when_unanswerable": 1,
+  "missed": [
+   "q24",
+   "q29"
+  ]
+ }
+}

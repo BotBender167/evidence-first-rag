@@ -1,0 +1,8 @@
+fastembed==0.10.0
+huggingface_hub
+numpy
+onnxruntime
+pypdf==7.4.2
+rank-bm25==0.2.2
+tokenizers
+pytest
